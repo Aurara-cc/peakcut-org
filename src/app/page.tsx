@@ -300,9 +300,24 @@ export default function HomePage() {
                   desc: "Should you pay $15–$29/mo or self-host BYOK with FFmpeg?",
                 },
                 {
+                  href: "/peakcut-vs-klap",
+                  title: "PeakCut vs Klap (2026)",
+                  desc: "Open-source GitHub AI clipper vs 30-second cloud Shorts.",
+                },
+                {
+                  href: "/install/windows",
+                  title: "PeakCut Windows 10/11 Install Guide",
+                  desc: "Avoid MAX_PATH sherpa-onnx crashes and configure FFmpeg PATH cleanly.",
+                },
+                {
                   href: "/install/docker",
                   title: "PeakCut Docker & VPS Deploy Guide",
                   desc: "Run PeakCut + PostgreSQL + Caddy HTTPS on a $5–$10/mo CPU server.",
+                },
+                {
+                  href: "/guides/ollama-local-llm",
+                  title: "PeakCut + Ollama 100% Free Local LLM",
+                  desc: "Run completely offline AI clipping with Qwen 2.5 or Llama 3.1 ($0 API).",
                 },
                 {
                   href: "/troubleshooting",

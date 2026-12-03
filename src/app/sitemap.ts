@@ -10,8 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "", priority: 1.0, changeFrequency: "daily" as const },
     { path: "/peakcut-vs-openshorts-vs-supoclip", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/peakcut-vs-opus-clip", priority: 0.9, changeFrequency: "weekly" as const },
+    { path: "/peakcut-vs-klap", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/cloud-alternatives", priority: 0.9, changeFrequency: "weekly" as const },
+    { path: "/install/windows", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/install/docker", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/guides/ollama-local-llm", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/troubleshooting", priority: 0.85, changeFrequency: "weekly" as const },
   ];
 

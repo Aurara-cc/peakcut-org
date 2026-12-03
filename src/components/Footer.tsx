@@ -34,8 +34,18 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/install/windows" className="hover:text-emerald-400 transition-colors">
+                  Windows 10/11 Install Guide
+                </Link>
+              </li>
+              <li>
                 <Link href="/install/docker" className="hover:text-emerald-400 transition-colors">
                   Docker & VPS Deploy
+                </Link>
+              </li>
+              <li>
+                <Link href="/guides/ollama-local-llm" className="hover:text-emerald-400 transition-colors">
+                  Ollama 100% Free Local LLM
                 </Link>
               </li>
               <li>
@@ -65,6 +75,14 @@ export function Footer() {
                   className="hover:text-emerald-400 transition-colors"
                 >
                   PeakCut vs Opus Clip
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/peakcut-vs-klap"
+                  className="hover:text-emerald-400 transition-colors"
+                >
+                  PeakCut vs Klap
                 </Link>
               </li>
               <li>
